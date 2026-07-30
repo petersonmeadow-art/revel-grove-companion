@@ -1,4 +1,4 @@
-const CACHE_NAME = 'revel-grove-v1';
+const CACHE_NAME = 'revel-grove-v2';
 const SHELL_FILES = [
   './',
   './index.html',
@@ -7,6 +7,7 @@ const SHELL_FILES = [
   './js/app.js',
   './data/schedule.json',
   './data/village-map.jpg',
+  './data/map-categories.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-512-maskable.png',

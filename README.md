@@ -44,27 +44,65 @@ step, it's static files.
 
 ## Using it
 
-- **Schedule tab** — a search box sits above the full list. Type an act's
-  name (e.g. "Puke & Snot") and it filters down to every showing of that
-  act — each with its own time and stage — since most acts repeat several
-  times a day on different stages. Tap the star on any specific showing to
-  add just that one to Favorites. Ships with a few clearly-labeled sample
-  acts so you can see the format. Tap the **+** button to add real acts
-  once the 2026 lineup is posted (tap an existing act to edit or delete
-  it). No coding needed — it's all in-app.
+- **Schedule tab** — a **Date** dropdown sits at the top (defaults to "All
+  Dates"), pulled from the season's real operating dates (Sat/Sun + Labor
+  Day Monday). Pick a date and the full bill, search, and favorites all
+  filter down to just what's valid that day — acts that rotate by weekend
+  only show up on their actual dates. Below that, a search box filters by
+  act name across whichever date is selected — type "Puke & Snot" and it
+  shows every showing of that act, each with its own time and stage. Tap
+  the star on any specific showing to add it to Favorites. Ships with a
+  few clearly-labeled sample acts so you can see the format. Tap the **+**
+  button to add real acts once the 2026 lineup is posted (tap an existing
+  act to edit or delete it). No coding needed — it's all in-app.
+
 - **Map tab** — ships with the official Revel Grove village map baked in,
   with every category color-coded (red = shops, yellow = stages, purple =
-  beer/wine, blue = food), so there's nothing to set up. Pinch to zoom, drag
-  to pan. Tap "Drop a Pin," then tap anywhere on the map to label a spot —
-  useful for things the map itself doesn't label, like where you parked or
-  where your group is meeting up. "Replace Image" lets you swap in your own
-  photo instead; "Use Default Map" switches back.
+  beer/wine, blue = food), so there's nothing to set up. A row of filter
+  chips above the map (All / Shops / Stages / Beer/Wine / Food / Clear)
+  lets you toggle which category's markers show, mirroring the site's own
+  filter buttons. **Note on accuracy:** these marker positions were
+  detected automatically by matching each category's exact color in the
+  map image and clustering the matched pixels into points — not manually
+  verified building-by-building. They should be close, but if one looks
+  off, there's no in-app way to nudge it (they're a background layer, not
+  editable pins) — let me know and I can adjust the source data. Soda and
+  Games aren't included as toggles: the site doesn't appear to highlight
+  distinct regions for those two categories (soda already shows via the
+  fixed "Royal Spigots" icons baked into the map art), so there was nothing
+  reliable to detect.
+
+  Pinch to zoom, drag to pan. Tap "Drop a Pin," then tap anywhere on the
+  map to label a spot yourself — useful for things the map doesn't cover,
+  like where you parked or where your group is meeting up. "Replace Image"
+  lets you swap in your own photo instead; **note that doing so hides the
+  category filter chips**, since the auto-detected marker positions are
+  calibrated to the official map image and won't line up with a different
+  photo. "Use Default Map" switches back and restores the category filters.
 - **Favorites tab** — tap the star on any act in the Schedule tab to pin it
   here for quick reference during the day.
 
 All data (acts, favorites, the map image, pins) is stored locally in the
 browser on that device — nothing is sent anywhere, and nothing requires a
 network connection after the first install.
+
+## A note on updates and caching
+
+This app caches itself aggressively on purpose (that's what makes it work
+with zero signal), which means **updates don't reach an already-installed
+phone automatically**. Two layers to know about:
+
+- **The service worker cache** — holds the actual app files. Every time I
+  ship a real update to the underlying files (new schedule data, a new map
+  image, etc.), the cache version bumps internally so your phone fetches
+  fresh copies next time it opens with a connection. You may need to open
+  the app twice in a row (once to download the update in the background,
+  once more for it to take over) — that's normal PWA behavior, not a bug.
+- **Your own saved data** — the small circular reset button (↻) next to
+  the Date dropdown reloads the bundled schedule fresh, discarding any
+  acts you added by hand (favorites and map pins aren't touched). Use this
+  after an update if the schedule looks stale — e.g. the date dropdown
+  only shows "All Dates" with nothing else, or acts look out of date.
 
 ## Updating the schedule later
 

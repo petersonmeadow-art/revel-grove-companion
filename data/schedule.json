@@ -1,5 +1,83 @@
 {
-  "note": "2025 SEASON DATA (parsed directly from rennfest.com's live schedule page, all 12 stages), for PREVIEW PURPOSES ONLY -- replace with the real 2026 lineup once posted. The 'notes' field shows which dates each showing applies to, since many acts rotate by weekend.",
+  "note": "2025 SEASON DATA (parsed directly from rennfest.com's live schedule page, all 13 stages), for PREVIEW PURPOSES ONLY -- replace with the real 2026 lineup once posted. dateStart/dateEnd (MM-DD, no year) mark which operating dates a rotating act applies to; null means every operating day.",
+  "operatingDates": [
+    {
+      "code": "08-23",
+      "label": "Sat, Aug 23"
+    },
+    {
+      "code": "08-24",
+      "label": "Sun, Aug 24"
+    },
+    {
+      "code": "08-30",
+      "label": "Sat, Aug 30"
+    },
+    {
+      "code": "08-31",
+      "label": "Sun, Aug 31"
+    },
+    {
+      "code": "09-01",
+      "label": "Mon, Sep 1"
+    },
+    {
+      "code": "09-06",
+      "label": "Sat, Sep 6"
+    },
+    {
+      "code": "09-07",
+      "label": "Sun, Sep 7"
+    },
+    {
+      "code": "09-13",
+      "label": "Sat, Sep 13"
+    },
+    {
+      "code": "09-14",
+      "label": "Sun, Sep 14"
+    },
+    {
+      "code": "09-20",
+      "label": "Sat, Sep 20"
+    },
+    {
+      "code": "09-21",
+      "label": "Sun, Sep 21"
+    },
+    {
+      "code": "09-27",
+      "label": "Sat, Sep 27"
+    },
+    {
+      "code": "09-28",
+      "label": "Sun, Sep 28"
+    },
+    {
+      "code": "10-04",
+      "label": "Sat, Oct 4"
+    },
+    {
+      "code": "10-05",
+      "label": "Sun, Oct 5"
+    },
+    {
+      "code": "10-11",
+      "label": "Sat, Oct 11"
+    },
+    {
+      "code": "10-12",
+      "label": "Sun, Oct 12"
+    },
+    {
+      "code": "10-18",
+      "label": "Sat, Oct 18"
+    },
+    {
+      "code": "10-19",
+      "label": "Sun, Oct 19"
+    }
+  ],
   "acts": [
     {
       "id": "y25b_001",
@@ -7,6 +85,8 @@
       "stage": "Gatehouse Stage",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -15,6 +95,8 @@
       "stage": "Gatehouse Stage",
       "start": "10:45",
       "end": "11:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -23,6 +105,8 @@
       "stage": "Gatehouse Stage",
       "start": "11:20",
       "end": "11:40",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -31,6 +115,8 @@
       "stage": "Gatehouse Stage",
       "start": "11:30",
       "end": "11:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -39,6 +125,8 @@
       "stage": "Gatehouse Stage",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -47,6 +135,8 @@
       "stage": "Gatehouse Stage",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -55,6 +145,8 @@
       "stage": "Gatehouse Stage",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -63,6 +155,8 @@
       "stage": "Gatehouse Stage",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-27",
+      "dateEnd": "10-19",
       "notes": "Sep 27–Oct 19"
     },
     {
@@ -71,6 +165,8 @@
       "stage": "Gatehouse Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -79,6 +175,8 @@
       "stage": "Gatehouse Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -87,6 +185,8 @@
       "stage": "Gatehouse Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -95,6 +195,8 @@
       "stage": "Gatehouse Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "09-27",
+      "dateEnd": "09-28",
       "notes": "Sep 27–Sep 28"
     },
     {
@@ -103,6 +205,8 @@
       "stage": "Gatehouse Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -111,6 +215,8 @@
       "stage": "Gatehouse Stage",
       "start": "13:15",
       "end": "13:35",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -119,6 +225,8 @@
       "stage": "Gatehouse Stage",
       "start": "13:15",
       "end": "13:35",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -127,6 +235,8 @@
       "stage": "Gatehouse Stage",
       "start": "13:15",
       "end": "13:35",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -135,6 +245,8 @@
       "stage": "Gatehouse Stage",
       "start": "13:15",
       "end": "13:35",
+      "dateStart": "09-27",
+      "dateEnd": "10-19",
       "notes": "Sep 27–Oct 19"
     },
     {
@@ -143,6 +255,8 @@
       "stage": "Gatehouse Stage",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -151,6 +265,8 @@
       "stage": "Gatehouse Stage",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -159,6 +275,8 @@
       "stage": "Gatehouse Stage",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -167,6 +285,8 @@
       "stage": "Gatehouse Stage",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "09-27",
+      "dateEnd": "09-28",
       "notes": "Sep 27–Sep 28"
     },
     {
@@ -175,6 +295,8 @@
       "stage": "Gatehouse Stage",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -183,6 +305,8 @@
       "stage": "Gatehouse Stage",
       "start": "14:30",
       "end": "14:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -191,6 +315,8 @@
       "stage": "Gatehouse Stage",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -199,6 +325,8 @@
       "stage": "Gatehouse Stage",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -207,6 +335,8 @@
       "stage": "Gatehouse Stage",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -215,6 +345,8 @@
       "stage": "Gatehouse Stage",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": "09-27",
+      "dateEnd": "10-19",
       "notes": "Sep 27–Oct 19"
     },
     {
@@ -223,6 +355,8 @@
       "stage": "Gatehouse Stage",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -231,6 +365,8 @@
       "stage": "Gatehouse Stage",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -239,6 +375,8 @@
       "stage": "Gatehouse Stage",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -247,6 +385,8 @@
       "stage": "Gatehouse Stage",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -255,6 +395,8 @@
       "stage": "Gatehouse Stage",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -263,6 +405,8 @@
       "stage": "Gatehouse Stage",
       "start": "16:15",
       "end": "16:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -271,6 +415,8 @@
       "stage": "Gatehouse Stage",
       "start": "16:45",
       "end": "17:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -279,6 +425,8 @@
       "stage": "Gatehouse Stage",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -287,6 +435,8 @@
       "stage": "Gatehouse Stage",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -295,6 +445,8 @@
       "stage": "Gatehouse Stage",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -303,6 +455,8 @@
       "stage": "Gatehouse Stage",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": "09-27",
+      "dateEnd": "10-19",
       "notes": "Sep 27–Oct 19"
     },
     {
@@ -311,6 +465,8 @@
       "stage": "Gatehouse Stage",
       "start": "17:45",
       "end": "18:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -319,6 +475,8 @@
       "stage": "Lyric Stage",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -327,6 +485,8 @@
       "stage": "Lyric Stage",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-28",
       "notes": "Aug 23–Sep 28"
     },
     {
@@ -335,6 +495,8 @@
       "stage": "Lyric Stage",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-05",
       "notes": "Oct 4–Oct 5"
     },
     {
@@ -343,6 +505,8 @@
       "stage": "Lyric Stage",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -351,6 +515,8 @@
       "stage": "Lyric Stage",
       "start": "11:00",
       "end": "11:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -359,6 +525,8 @@
       "stage": "Lyric Stage",
       "start": "11:30",
       "end": "11:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -367,6 +535,8 @@
       "stage": "Lyric Stage",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -375,6 +545,8 @@
       "stage": "Lyric Stage",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": "08-23",
+      "dateEnd": "09-28",
       "notes": "Aug 23–Sep 28"
     },
     {
@@ -383,6 +555,8 @@
       "stage": "Lyric Stage",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": "10-04",
+      "dateEnd": "10-05",
       "notes": "Oct 4–Oct 5"
     },
     {
@@ -391,6 +565,8 @@
       "stage": "Lyric Stage",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -399,6 +575,8 @@
       "stage": "Lyric Stage",
       "start": "13:15",
       "end": "13:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -407,6 +585,8 @@
       "stage": "Lyric Stage",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -415,6 +595,8 @@
       "stage": "Lyric Stage",
       "start": "14:45",
       "end": "15:05",
+      "dateStart": "08-23",
+      "dateEnd": "09-28",
       "notes": "Aug 23–Sep 28"
     },
     {
@@ -423,6 +605,8 @@
       "stage": "Lyric Stage",
       "start": "14:45",
       "end": "15:05",
+      "dateStart": "10-04",
+      "dateEnd": "10-05",
       "notes": "Oct 4–Oct 5"
     },
     {
@@ -431,6 +615,8 @@
       "stage": "Lyric Stage",
       "start": "14:45",
       "end": "15:05",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -439,6 +625,8 @@
       "stage": "Lyric Stage",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -447,6 +635,8 @@
       "stage": "Lyric Stage",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -455,6 +645,8 @@
       "stage": "Lyric Stage",
       "start": "16:15",
       "end": "16:35",
+      "dateStart": "10-04",
+      "dateEnd": "10-05",
       "notes": "Oct 4–Oct 5"
     },
     {
@@ -463,6 +655,8 @@
       "stage": "Lyric Stage",
       "start": "16:15",
       "end": "16:35",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -471,6 +665,8 @@
       "stage": "Lyric Stage",
       "start": "16:45",
       "end": "17:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -479,6 +675,8 @@
       "stage": "Lyric Stage",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -487,6 +685,8 @@
       "stage": "Lyric Stage",
       "start": "17:30",
       "end": "17:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -495,6 +695,8 @@
       "stage": "Lyric Stage",
       "start": "18:15",
       "end": "18:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -503,6 +705,8 @@
       "stage": "Reveler's Bower",
       "start": "11:00",
       "end": "11:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -511,6 +715,8 @@
       "stage": "Reveler's Bower",
       "start": "11:30",
       "end": "11:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -519,6 +725,8 @@
       "stage": "Reveler's Bower",
       "start": "11:40",
       "end": "12:00",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -527,6 +735,8 @@
       "stage": "Reveler's Bower",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -535,6 +745,8 @@
       "stage": "Reveler's Bower",
       "start": "12:15",
       "end": "12:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -543,6 +755,8 @@
       "stage": "Reveler's Bower",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -551,6 +765,8 @@
       "stage": "Reveler's Bower",
       "start": "12:55",
       "end": "13:15",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -559,6 +775,8 @@
       "stage": "Reveler's Bower",
       "start": "13:15",
       "end": "13:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -567,6 +785,8 @@
       "stage": "Reveler's Bower",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -575,6 +795,8 @@
       "stage": "Reveler's Bower",
       "start": "14:45",
       "end": "15:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -583,6 +805,8 @@
       "stage": "Reveler's Bower",
       "start": "15:20",
       "end": "15:40",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -591,6 +815,8 @@
       "stage": "Reveler's Bower",
       "start": "15:30",
       "end": "15:50",
+      "dateStart": "09-20",
+      "dateEnd": "09-28",
       "notes": "Sep 20–Sep 28"
     },
     {
@@ -599,6 +825,8 @@
       "stage": "Reveler's Bower",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -607,6 +835,8 @@
       "stage": "Reveler's Bower",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -615,6 +845,8 @@
       "stage": "Reveler's Bower",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -623,6 +855,8 @@
       "stage": "Globe Theatre",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "08-30",
+      "dateEnd": "09-01",
       "notes": "Aug 30–Sep 1"
     },
     {
@@ -631,6 +865,8 @@
       "stage": "Globe Theatre",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -639,6 +875,8 @@
       "stage": "Globe Theatre",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -647,6 +885,8 @@
       "stage": "Globe Theatre",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -655,6 +895,8 @@
       "stage": "Globe Theatre",
       "start": "11:00",
       "end": "11:20",
+      "dateStart": "08-23",
+      "dateEnd": "08-24",
       "notes": "Aug 23–Aug 24"
     },
     {
@@ -663,6 +905,8 @@
       "stage": "Globe Theatre",
       "start": "11:00",
       "end": "11:20",
+      "dateStart": "09-06",
+      "dateEnd": "10-19",
       "notes": "Sep 6–Oct 19"
     },
     {
@@ -671,6 +915,8 @@
       "stage": "Globe Theatre",
       "start": "11:30",
       "end": "11:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -679,6 +925,8 @@
       "stage": "Globe Theatre",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -687,6 +935,8 @@
       "stage": "Globe Theatre",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "09-06",
+      "dateEnd": "10-19",
       "notes": "Sep 6–Oct 19"
     },
     {
@@ -695,6 +945,8 @@
       "stage": "Globe Theatre",
       "start": "13:00",
       "end": "13:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -703,6 +955,8 @@
       "stage": "Globe Theatre",
       "start": "13:30",
       "end": "13:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -711,6 +965,8 @@
       "stage": "Globe Theatre",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -719,6 +975,8 @@
       "stage": "Globe Theatre",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -727,6 +985,8 @@
       "stage": "Globe Theatre",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -735,6 +995,8 @@
       "stage": "Globe Theatre",
       "start": "16:15",
       "end": "16:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -743,6 +1005,8 @@
       "stage": "Globe Theatre",
       "start": "16:45",
       "end": "17:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -751,6 +1015,8 @@
       "stage": "Globe Theatre",
       "start": "17:15",
       "end": "17:35",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -759,6 +1025,8 @@
       "stage": "Royal Fox Theatre",
       "start": "10:45",
       "end": "11:05",
+      "dateStart": "09-13",
+      "dateEnd": "09-28",
       "notes": "Sep 13–Sep 28"
     },
     {
@@ -767,6 +1035,8 @@
       "stage": "Royal Fox Theatre",
       "start": "10:45",
       "end": "11:05",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -775,6 +1045,8 @@
       "stage": "Royal Fox Theatre",
       "start": "11:30",
       "end": "11:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -783,6 +1055,8 @@
       "stage": "Royal Fox Theatre",
       "start": "12:15",
       "end": "12:35",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -791,6 +1065,8 @@
       "stage": "Royal Fox Theatre",
       "start": "12:15",
       "end": "12:35",
+      "dateStart": "09-13",
+      "dateEnd": "09-28",
       "notes": "Sep 13–Sep 28"
     },
     {
@@ -799,6 +1075,8 @@
       "stage": "Royal Fox Theatre",
       "start": "12:15",
       "end": "12:35",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -807,6 +1085,8 @@
       "stage": "Royal Fox Theatre",
       "start": "13:00",
       "end": "13:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -815,6 +1095,8 @@
       "stage": "Royal Fox Theatre",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -823,6 +1105,8 @@
       "stage": "Royal Fox Theatre",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-28",
       "notes": "Sep 13–Sep 28"
     },
     {
@@ -831,6 +1115,8 @@
       "stage": "Royal Fox Theatre",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -839,6 +1125,8 @@
       "stage": "Royal Fox Theatre",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -847,6 +1135,8 @@
       "stage": "Royal Fox Theatre",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -855,6 +1145,8 @@
       "stage": "Royal Fox Theatre",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-28",
       "notes": "Sep 13–Sep 28"
     },
     {
@@ -863,6 +1155,8 @@
       "stage": "Royal Fox Theatre",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -871,6 +1165,8 @@
       "stage": "Royal Fox Theatre",
       "start": "16:45",
       "end": "17:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -879,6 +1175,8 @@
       "stage": "Royal Fox Theatre",
       "start": "17:30",
       "end": "17:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -887,6 +1185,8 @@
       "stage": "White Hart Tavern",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-21",
       "notes": "Aug 23–Sep 21"
     },
     {
@@ -895,6 +1195,8 @@
       "stage": "White Hart Tavern",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "09-27",
+      "dateEnd": "09-28",
       "notes": "Sep 27–Sep 28"
     },
     {
@@ -903,6 +1205,8 @@
       "stage": "White Hart Tavern",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -911,6 +1215,8 @@
       "stage": "White Hart Tavern",
       "start": "11:15",
       "end": "11:35",
+      "dateStart": "08-23",
+      "dateEnd": "09-01",
       "notes": "Aug 23–Sep 1"
     },
     {
@@ -919,6 +1225,8 @@
       "stage": "White Hart Tavern",
       "start": "11:15",
       "end": "11:35",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -927,6 +1235,8 @@
       "stage": "White Hart Tavern",
       "start": "11:15",
       "end": "11:35",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -935,6 +1245,8 @@
       "stage": "White Hart Tavern",
       "start": "11:15",
       "end": "11:35",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -943,6 +1255,8 @@
       "stage": "White Hart Tavern",
       "start": "11:15",
       "end": "11:35",
+      "dateStart": "09-27",
+      "dateEnd": "10-19",
       "notes": "Sep 27–Oct 19"
     },
     {
@@ -951,6 +1265,8 @@
       "stage": "White Hart Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "08-23",
+      "dateEnd": "09-21",
       "notes": "Aug 23–Sep 21"
     },
     {
@@ -959,6 +1275,8 @@
       "stage": "White Hart Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-27",
+      "dateEnd": "09-28",
       "notes": "Sep 27–Sep 28"
     },
     {
@@ -967,6 +1285,8 @@
       "stage": "White Hart Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -975,6 +1295,8 @@
       "stage": "White Hart Tavern",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": "08-23",
+      "dateEnd": "09-01",
       "notes": "Aug 23–Sep 1"
     },
     {
@@ -983,6 +1305,8 @@
       "stage": "White Hart Tavern",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -991,6 +1315,8 @@
       "stage": "White Hart Tavern",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -999,6 +1325,8 @@
       "stage": "White Hart Tavern",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -1007,6 +1335,8 @@
       "stage": "White Hart Tavern",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": "09-27",
+      "dateEnd": "10-19",
       "notes": "Sep 27–Oct 19"
     },
     {
@@ -1015,6 +1345,8 @@
       "stage": "White Hart Tavern",
       "start": "13:30",
       "end": "13:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1023,6 +1355,8 @@
       "stage": "White Hart Tavern",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "08-23",
+      "dateEnd": "09-01",
       "notes": "Aug 23–Sep 1"
     },
     {
@@ -1031,6 +1365,8 @@
       "stage": "White Hart Tavern",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -1039,6 +1375,8 @@
       "stage": "White Hart Tavern",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1047,6 +1385,8 @@
       "stage": "White Hart Tavern",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -1055,6 +1395,8 @@
       "stage": "White Hart Tavern",
       "start": "13:45",
       "end": "14:05",
+      "dateStart": "09-27",
+      "dateEnd": "10-19",
       "notes": "Sep 27–Oct 19"
     },
     {
@@ -1063,6 +1405,8 @@
       "stage": "White Hart Tavern",
       "start": "14:30",
       "end": "14:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-21",
       "notes": "Aug 23–Sep 21"
     },
     {
@@ -1071,6 +1415,8 @@
       "stage": "White Hart Tavern",
       "start": "14:30",
       "end": "14:50",
+      "dateStart": "09-27",
+      "dateEnd": "09-28",
       "notes": "Sep 27–Sep 28"
     },
     {
@@ -1079,6 +1425,8 @@
       "stage": "White Hart Tavern",
       "start": "14:30",
       "end": "14:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1087,6 +1435,8 @@
       "stage": "White Hart Tavern",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": "08-23",
+      "dateEnd": "09-01",
       "notes": "Aug 23–Sep 1"
     },
     {
@@ -1095,6 +1445,8 @@
       "stage": "White Hart Tavern",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -1103,6 +1455,8 @@
       "stage": "White Hart Tavern",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1111,6 +1465,8 @@
       "stage": "White Hart Tavern",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -1119,6 +1475,8 @@
       "stage": "White Hart Tavern",
       "start": "15:15",
       "end": "15:35",
+      "dateStart": "09-27",
+      "dateEnd": "10-19",
       "notes": "Sep 27–Oct 19"
     },
     {
@@ -1127,6 +1485,8 @@
       "stage": "White Hart Tavern",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1135,6 +1495,8 @@
       "stage": "White Hart Tavern",
       "start": "16:45",
       "end": "17:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1143,6 +1505,8 @@
       "stage": "White Hart Tavern",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": "08-23",
+      "dateEnd": "09-21",
       "notes": "Aug 23–Sep 21"
     },
     {
@@ -1151,6 +1515,8 @@
       "stage": "White Hart Tavern",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": "09-27",
+      "dateEnd": "09-28",
       "notes": "Sep 27–Sep 28"
     },
     {
@@ -1159,6 +1525,8 @@
       "stage": "White Hart Tavern",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1167,6 +1535,8 @@
       "stage": "White Hart Tavern",
       "start": "17:45",
       "end": "18:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1175,6 +1545,8 @@
       "stage": "Cottage Stage",
       "start": "11:00",
       "end": "11:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1183,6 +1555,8 @@
       "stage": "Cottage Stage",
       "start": "11:30",
       "end": "11:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1191,6 +1565,8 @@
       "stage": "Cottage Stage",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1199,6 +1575,8 @@
       "stage": "Cottage Stage",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -1207,6 +1585,8 @@
       "stage": "Cottage Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -1215,6 +1595,8 @@
       "stage": "Cottage Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1223,6 +1605,8 @@
       "stage": "Cottage Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "09-20",
+      "dateEnd": "10-19",
       "notes": "Sep 20–Oct 19"
     },
     {
@@ -1231,6 +1615,8 @@
       "stage": "Cottage Stage",
       "start": "13:00",
       "end": "13:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1239,6 +1625,8 @@
       "stage": "Cottage Stage",
       "start": "13:30",
       "end": "13:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1247,6 +1635,8 @@
       "stage": "Cottage Stage",
       "start": "14:30",
       "end": "14:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1255,6 +1645,8 @@
       "stage": "Cottage Stage",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1263,6 +1655,8 @@
       "stage": "Cottage Stage",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "09-20",
+      "dateEnd": "10-19",
       "notes": "Sep 20–Oct 19"
     },
     {
@@ -1271,6 +1665,8 @@
       "stage": "Cottage Stage",
       "start": "15:30",
       "end": "15:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-14",
       "notes": "Aug 23–Sep 14"
     },
     {
@@ -1279,6 +1675,8 @@
       "stage": "Cottage Stage",
       "start": "15:30",
       "end": "15:50",
+      "dateStart": "09-27",
+      "dateEnd": "10-19",
       "notes": "Sep 27–Oct 19"
     },
     {
@@ -1287,6 +1685,8 @@
       "stage": "Cottage Stage",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1295,6 +1695,8 @@
       "stage": "Cottage Stage",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1303,6 +1705,8 @@
       "stage": "Cottage Stage",
       "start": "17:15",
       "end": "17:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1311,6 +1715,8 @@
       "stage": "Grounds for Defense",
       "start": "11:30",
       "end": "11:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1319,6 +1725,8 @@
       "stage": "Grounds for Defense",
       "start": "12:20",
       "end": "12:40",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1327,6 +1735,8 @@
       "stage": "Grounds for Defense",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1335,6 +1745,8 @@
       "stage": "Grounds for Defense",
       "start": "13:00",
       "end": "13:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1343,6 +1755,8 @@
       "stage": "Grounds for Defense",
       "start": "13:15",
       "end": "13:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1351,6 +1765,8 @@
       "stage": "Grounds for Defense",
       "start": "14:15",
       "end": "14:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1359,6 +1775,8 @@
       "stage": "Grounds for Defense",
       "start": "14:40",
       "end": "15:00",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1367,6 +1785,8 @@
       "stage": "Grounds for Defense",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1375,6 +1795,8 @@
       "stage": "Grounds for Defense",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1383,6 +1805,8 @@
       "stage": "Grounds for Defense",
       "start": "16:15",
       "end": "16:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1391,6 +1815,8 @@
       "stage": "Grounds for Defense",
       "start": "17:25",
       "end": "17:45",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1399,6 +1825,8 @@
       "stage": "Grounds for Defense",
       "start": "17:30",
       "end": "17:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1407,6 +1835,8 @@
       "stage": "The Blackfriars",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "09-14",
+      "dateEnd": "09-14",
       "notes": "Sep 14 only"
     },
     {
@@ -1415,6 +1845,8 @@
       "stage": "The Blackfriars",
       "start": "11:15",
       "end": "11:35",
+      "dateStart": "09-06",
+      "dateEnd": "09-28",
       "notes": "Sep 6–Sep 28"
     },
     {
@@ -1423,6 +1855,8 @@
       "stage": "The Blackfriars",
       "start": "11:15",
       "end": "11:35",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1431,6 +1865,8 @@
       "stage": "The Blackfriars",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "08-23",
+      "dateEnd": "09-01",
       "notes": "Aug 23–Sep 1"
     },
     {
@@ -1439,6 +1875,8 @@
       "stage": "The Blackfriars",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -1447,6 +1885,8 @@
       "stage": "The Blackfriars",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-28",
       "notes": "Sep 13–Sep 28"
     },
     {
@@ -1455,6 +1895,8 @@
       "stage": "The Blackfriars",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -1463,6 +1905,8 @@
       "stage": "The Blackfriars",
       "start": "12:45",
       "end": "13:05",
+      "dateStart": "09-06",
+      "dateEnd": "09-28",
       "notes": "Sep 6–Sep 28"
     },
     {
@@ -1471,6 +1915,8 @@
       "stage": "The Blackfriars",
       "start": "13:30",
       "end": "13:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-01",
       "notes": "Aug 23–Sep 1"
     },
     {
@@ -1479,6 +1925,8 @@
       "stage": "The Blackfriars",
       "start": "13:30",
       "end": "13:50",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -1487,6 +1935,8 @@
       "stage": "The Blackfriars",
       "start": "13:30",
       "end": "13:50",
+      "dateStart": "09-13",
+      "dateEnd": "09-28",
       "notes": "Sep 13–Sep 28"
     },
     {
@@ -1495,6 +1945,8 @@
       "stage": "The Blackfriars",
       "start": "13:30",
       "end": "13:50",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -1503,6 +1955,8 @@
       "stage": "The Blackfriars",
       "start": "14:15",
       "end": "14:35",
+      "dateStart": "09-06",
+      "dateEnd": "09-28",
       "notes": "Sep 6–Sep 28"
     },
     {
@@ -1511,6 +1965,8 @@
       "stage": "The Blackfriars",
       "start": "14:15",
       "end": "14:35",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1519,6 +1975,8 @@
       "stage": "The Blackfriars",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1527,6 +1985,8 @@
       "stage": "The Blackfriars",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": "08-23",
+      "dateEnd": "09-01",
       "notes": "Aug 23–Sep 1"
     },
     {
@@ -1535,6 +1995,8 @@
       "stage": "The Blackfriars",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -1543,6 +2005,8 @@
       "stage": "The Blackfriars",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": "09-13",
+      "dateEnd": "09-28",
       "notes": "Sep 13–Sep 28"
     },
     {
@@ -1551,6 +2015,8 @@
       "stage": "The Blackfriars",
       "start": "15:45",
       "end": "16:05",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -1559,6 +2025,8 @@
       "stage": "The Blackfriars",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "09-06",
+      "dateEnd": "09-28",
       "notes": "Sep 6–Sep 28"
     },
     {
@@ -1567,6 +2035,8 @@
       "stage": "The Blackfriars",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1575,6 +2045,8 @@
       "stage": "The Blackfriars",
       "start": "17:15",
       "end": "17:35",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -1583,6 +2055,8 @@
       "stage": "The Blackfriars",
       "start": "17:15",
       "end": "17:35",
+      "dateStart": "09-13",
+      "dateEnd": "09-28",
       "notes": "Sep 13–Sep 28"
     },
     {
@@ -1591,6 +2065,8 @@
       "stage": "The Blackfriars",
       "start": "17:15",
       "end": "17:35",
+      "dateStart": "10-11",
+      "dateEnd": "10-19",
       "notes": "Oct 11–Oct 19"
     },
     {
@@ -1599,6 +2075,8 @@
       "stage": "Fortune Stage",
       "start": "10:45",
       "end": "11:05",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1607,6 +2085,8 @@
       "stage": "Fortune Stage",
       "start": "11:30",
       "end": "11:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1615,6 +2095,8 @@
       "stage": "Fortune Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "09-06",
+      "dateEnd": "09-28",
       "notes": "Sep 6–Sep 28"
     },
     {
@@ -1623,6 +2105,8 @@
       "stage": "Fortune Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1631,6 +2115,8 @@
       "stage": "Fortune Stage",
       "start": "13:15",
       "end": "13:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1639,6 +2125,8 @@
       "stage": "Fortune Stage",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1647,6 +2135,8 @@
       "stage": "Fortune Stage",
       "start": "14:30",
       "end": "14:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1655,6 +2145,8 @@
       "stage": "Fortune Stage",
       "start": "15:30",
       "end": "15:50",
+      "dateStart": "09-06",
+      "dateEnd": "09-28",
       "notes": "Sep 6–Sep 28"
     },
     {
@@ -1663,6 +2155,8 @@
       "stage": "Fortune Stage",
       "start": "15:30",
       "end": "15:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1671,6 +2165,8 @@
       "stage": "Fortune Stage",
       "start": "16:15",
       "end": "16:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1679,6 +2175,8 @@
       "stage": "Fortune Stage",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1687,6 +2185,8 @@
       "stage": "Fortune Stage",
       "start": "17:30",
       "end": "17:50",
+      "dateStart": "09-06",
+      "dateEnd": "09-28",
       "notes": "Sep 6–Sep 28"
     },
     {
@@ -1695,6 +2195,8 @@
       "stage": "Market Stage",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -1703,6 +2205,8 @@
       "stage": "Market Stage",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -1711,6 +2215,8 @@
       "stage": "Market Stage",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1719,6 +2225,8 @@
       "stage": "Market Stage",
       "start": "11:30",
       "end": "11:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1727,6 +2235,8 @@
       "stage": "Market Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -1735,6 +2245,8 @@
       "stage": "Market Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -1743,6 +2255,8 @@
       "stage": "Market Stage",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1751,6 +2265,8 @@
       "stage": "Market Stage",
       "start": "13:30",
       "end": "13:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1759,6 +2275,8 @@
       "stage": "Market Stage",
       "start": "14:30",
       "end": "14:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -1767,6 +2285,8 @@
       "stage": "Market Stage",
       "start": "14:30",
       "end": "14:50",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -1775,6 +2295,8 @@
       "stage": "Market Stage",
       "start": "14:30",
       "end": "14:50",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1783,6 +2305,8 @@
       "stage": "Market Stage",
       "start": "15:30",
       "end": "15:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1791,6 +2315,8 @@
       "stage": "Market Stage",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -1799,6 +2325,8 @@
       "stage": "Market Stage",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -1807,6 +2335,8 @@
       "stage": "Market Stage",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": "10-04",
+      "dateEnd": "10-19",
       "notes": "Oct 4–Oct 19"
     },
     {
@@ -1815,6 +2345,8 @@
       "stage": "Market Stage",
       "start": "17:00",
       "end": "17:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1823,6 +2355,8 @@
       "stage": "Boars Head Tavern",
       "start": "10:30",
       "end": "10:50",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1831,6 +2365,8 @@
       "stage": "Boars Head Tavern",
       "start": "11:00",
       "end": "11:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1839,6 +2375,8 @@
       "stage": "Boars Head Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "08-23",
+      "dateEnd": "08-24",
       "notes": "Aug 23–Aug 24"
     },
     {
@@ -1847,6 +2385,8 @@
       "stage": "Boars Head Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "08-30",
+      "dateEnd": "09-01",
       "notes": "Aug 30–Sep 1"
     },
     {
@@ -1855,6 +2395,8 @@
       "stage": "Boars Head Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -1863,6 +2405,8 @@
       "stage": "Boars Head Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1871,6 +2415,8 @@
       "stage": "Boars Head Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -1879,6 +2425,8 @@
       "stage": "Boars Head Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "09-27",
+      "dateEnd": "10-05",
       "notes": "Sep 27–Oct 5"
     },
     {
@@ -1887,6 +2435,8 @@
       "stage": "Boars Head Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "10-11",
+      "dateEnd": "10-12",
       "notes": "Oct 11–Oct 12"
     },
     {
@@ -1895,6 +2445,8 @@
       "stage": "Boars Head Tavern",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": "10-18",
+      "dateEnd": "10-19",
       "notes": "Oct 18–Oct 19"
     },
     {
@@ -1903,6 +2455,8 @@
       "stage": "Boars Head Tavern",
       "start": "12:30",
       "end": "12:50",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1911,6 +2465,8 @@
       "stage": "Boars Head Tavern",
       "start": "13:00",
       "end": "13:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -1919,6 +2475,8 @@
       "stage": "Boars Head Tavern",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "08-23",
+      "dateEnd": "08-24",
       "notes": "Aug 23–Aug 24"
     },
     {
@@ -1927,6 +2485,8 @@
       "stage": "Boars Head Tavern",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "08-30",
+      "dateEnd": "09-01",
       "notes": "Aug 30–Sep 1"
     },
     {
@@ -1935,6 +2495,8 @@
       "stage": "Boars Head Tavern",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -1943,6 +2505,8 @@
       "stage": "Boars Head Tavern",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -1951,6 +2515,8 @@
       "stage": "Boars Head Tavern",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -1959,6 +2525,8 @@
       "stage": "Boars Head Tavern",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "09-27",
+      "dateEnd": "10-05",
       "notes": "Sep 27–Oct 5"
     },
     {
@@ -1967,6 +2535,8 @@
       "stage": "Boars Head Tavern",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "10-11",
+      "dateEnd": "10-12",
       "notes": "Oct 11–Oct 12"
     },
     {
@@ -1975,6 +2545,8 @@
       "stage": "Boars Head Tavern",
       "start": "14:00",
       "end": "14:20",
+      "dateStart": "10-18",
+      "dateEnd": "10-19",
       "notes": "Oct 18–Oct 19"
     },
     {
@@ -1983,6 +2555,8 @@
       "stage": "Boars Head Tavern",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "08-23",
+      "dateEnd": "08-24",
       "notes": "Aug 23–Aug 24"
     },
     {
@@ -1991,6 +2565,8 @@
       "stage": "Boars Head Tavern",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "08-30",
+      "dateEnd": "09-01",
       "notes": "Aug 30–Sep 1"
     },
     {
@@ -1999,6 +2575,8 @@
       "stage": "Boars Head Tavern",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -2007,6 +2585,8 @@
       "stage": "Boars Head Tavern",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -2015,6 +2595,8 @@
       "stage": "Boars Head Tavern",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -2023,6 +2605,8 @@
       "stage": "Boars Head Tavern",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "09-27",
+      "dateEnd": "10-05",
       "notes": "Sep 27–Oct 5"
     },
     {
@@ -2031,6 +2615,8 @@
       "stage": "Boars Head Tavern",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "10-11",
+      "dateEnd": "10-12",
       "notes": "Oct 11–Oct 12"
     },
     {
@@ -2039,6 +2625,8 @@
       "stage": "Boars Head Tavern",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": "10-18",
+      "dateEnd": "10-19",
       "notes": "Oct 18–Oct 19"
     },
     {
@@ -2047,6 +2635,8 @@
       "stage": "Boars Head Tavern",
       "start": "16:00",
       "end": "16:20",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -2055,6 +2645,8 @@
       "stage": "Boars Head Tavern",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "08-23",
+      "dateEnd": "08-24",
       "notes": "Aug 23–Aug 24"
     },
     {
@@ -2063,6 +2655,8 @@
       "stage": "Boars Head Tavern",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "08-30",
+      "dateEnd": "09-01",
       "notes": "Aug 30–Sep 1"
     },
     {
@@ -2071,6 +2665,8 @@
       "stage": "Boars Head Tavern",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "09-06",
+      "dateEnd": "09-07",
       "notes": "Sep 6–Sep 7"
     },
     {
@@ -2079,6 +2675,8 @@
       "stage": "Boars Head Tavern",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -2087,6 +2685,8 @@
       "stage": "Boars Head Tavern",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "09-20",
+      "dateEnd": "09-21",
       "notes": "Sep 20–Sep 21"
     },
     {
@@ -2095,6 +2695,8 @@
       "stage": "Boars Head Tavern",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "09-27",
+      "dateEnd": "10-05",
       "notes": "Sep 27–Oct 5"
     },
     {
@@ -2103,6 +2705,8 @@
       "stage": "Boars Head Tavern",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "10-11",
+      "dateEnd": "10-12",
       "notes": "Oct 11–Oct 12"
     },
     {
@@ -2111,6 +2715,8 @@
       "stage": "Boars Head Tavern",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": "10-18",
+      "dateEnd": "10-19",
       "notes": "Oct 18–Oct 19"
     },
     {
@@ -2119,6 +2725,8 @@
       "stage": "Boars Head Tavern",
       "start": "17:30",
       "end": "17:50",
+      "dateStart": "08-23",
+      "dateEnd": "09-07",
       "notes": "Aug 23–Sep 7"
     },
     {
@@ -2127,6 +2735,8 @@
       "stage": "Boars Head Tavern",
       "start": "17:30",
       "end": "17:50",
+      "dateStart": "09-13",
+      "dateEnd": "09-14",
       "notes": "Sep 13–Sep 14"
     },
     {
@@ -2135,6 +2745,8 @@
       "stage": "Boars Head Tavern",
       "start": "17:30",
       "end": "17:50",
+      "dateStart": "09-27",
+      "dateEnd": "09-28",
       "notes": "Sep 27–Sep 28"
     },
     {
@@ -2143,6 +2755,8 @@
       "stage": "Boars Head Tavern",
       "start": "18:15",
       "end": "18:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -2151,6 +2765,8 @@
       "stage": "The Joust Arena",
       "start": "11:15",
       "end": "11:35",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -2159,6 +2775,8 @@
       "stage": "The Joust Arena",
       "start": "12:00",
       "end": "12:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -2167,6 +2785,8 @@
       "stage": "The Joust Arena",
       "start": "13:00",
       "end": "13:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -2175,6 +2795,8 @@
       "stage": "The Joust Arena",
       "start": "15:00",
       "end": "15:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -2183,6 +2805,8 @@
       "stage": "The Joust Arena",
       "start": "16:30",
       "end": "16:50",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     },
     {
@@ -2191,6 +2815,8 @@
       "stage": "The Joust Arena",
       "start": "17:15",
       "end": "17:35",
+      "dateStart": "09-06",
+      "dateEnd": "10-19",
       "notes": "Sep 6–Oct 19"
     },
     {
@@ -2199,6 +2825,8 @@
       "stage": "The Joust Arena",
       "start": "18:00",
       "end": "18:20",
+      "dateStart": null,
+      "dateEnd": null,
       "notes": "Every operating day"
     }
   ]

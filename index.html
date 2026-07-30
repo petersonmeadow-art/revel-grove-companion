@@ -31,6 +31,13 @@
       <div class="crier-next" id="crier-next"></div>
     </div>
 
+    <div class="date-select-wrap">
+      <label for="date-select" class="date-select-label">Date</label>
+      <select id="date-select">
+        <option value="all">All Dates</option>
+      </select>
+      <button class="schedule-reset-btn" id="btn-reset-schedule" title="Reload the bundled schedule data">&#8635;</button>
+    </div>
     <div class="search-wrap">
       <input type="search" id="act-search" placeholder="Search an act by name&hellip;" autocomplete="off" />
       <button class="search-clear" id="act-search-clear" aria-label="Clear search" style="display:none;">&times;</button>
@@ -41,6 +48,14 @@
 
   <!-- MAP -->
   <section class="view" id="view-map">
+    <div class="map-filter-bar" id="map-filter-bar">
+      <button class="map-filter-chip active" data-cat="all">All</button>
+      <button class="map-filter-chip" data-cat="shops" style="--chip-color:#D32F2F;">Shops</button>
+      <button class="map-filter-chip" data-cat="stages" style="--chip-color:#c9b800;">Stages</button>
+      <button class="map-filter-chip" data-cat="beerwine" style="--chip-color:#6325b0;">Beer/Wine</button>
+      <button class="map-filter-chip" data-cat="food" style="--chip-color:#4653CB;">Food</button>
+      <button class="map-filter-chip" data-cat="clear">Clear</button>
+    </div>
     <div id="map-wrap">
       <div class="map-empty" id="map-empty">
         <h3 style="font-family:var(--font-display);color:var(--forest-dark);margin:0;">Map couldn't load</h3>
@@ -49,6 +64,7 @@
       </div>
       <div id="map-canvas-holder">
         <img id="map-img" alt="Village map" />
+        <div id="category-layer"></div>
         <div id="pins-layer"></div>
       </div>
     </div>
