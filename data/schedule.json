@@ -1,0 +1,2205 @@
+{
+  "note": "2025 SEASON DATA (parsed directly from rennfest.com's live schedule page, all 12 stages), for PREVIEW PURPOSES ONLY -- replace with the real 2026 lineup once posted. The 'notes' field shows which dates each showing applies to, since many acts rotate by weekend.",
+  "acts": [
+    {
+      "id": "y25b_001",
+      "name": "The Provoked Wife, I, ii",
+      "stage": "Gatehouse Stage",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_002",
+      "name": "The Royal Welcome: Village & Court",
+      "stage": "Gatehouse Stage",
+      "start": "10:45",
+      "end": "11:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_003",
+      "name": "Henry VIII, Act II, iii",
+      "stage": "Gatehouse Stage",
+      "start": "11:20",
+      "end": "11:40",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_004",
+      "name": "Daisy O'Danny's Improv Party!",
+      "stage": "Gatehouse Stage",
+      "start": "11:30",
+      "end": "11:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_005",
+      "name": "Bardy Pardy",
+      "stage": "Gatehouse Stage",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_006",
+      "name": "Brandon Kennedy",
+      "stage": "Gatehouse Stage",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_007",
+      "name": "Special Guests",
+      "stage": "Gatehouse Stage",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_008",
+      "name": "Les S. Moore Oops! All Danger.",
+      "stage": "Gatehouse Stage",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 27–Oct 19"
+    },
+    {
+      "id": "y25b_009",
+      "name": "Chaste Treasure-PG",
+      "stage": "Gatehouse Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_010",
+      "name": "Crimson Pirates",
+      "stage": "Gatehouse Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_011",
+      "name": "Special Guests",
+      "stage": "Gatehouse Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_012",
+      "name": "Bard City",
+      "stage": "Gatehouse Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Sep 27–Sep 28"
+    },
+    {
+      "id": "y25b_013",
+      "name": "Bad Idea Variety Show",
+      "stage": "Gatehouse Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_014",
+      "name": "Bardy Pardy",
+      "stage": "Gatehouse Stage",
+      "start": "13:15",
+      "end": "13:35",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_015",
+      "name": "Brandon Kennedy",
+      "stage": "Gatehouse Stage",
+      "start": "13:15",
+      "end": "13:35",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_016",
+      "name": "Special Guests",
+      "stage": "Gatehouse Stage",
+      "start": "13:15",
+      "end": "13:35",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_017",
+      "name": "Shakespeare Approves!",
+      "stage": "Gatehouse Stage",
+      "start": "13:15",
+      "end": "13:35",
+      "notes": "Sep 27–Oct 19"
+    },
+    {
+      "id": "y25b_018",
+      "name": "Chaste Treasure-PG",
+      "stage": "Gatehouse Stage",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_019",
+      "name": "Crimson Pirates",
+      "stage": "Gatehouse Stage",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_020",
+      "name": "Special Guests",
+      "stage": "Gatehouse Stage",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_021",
+      "name": "Bard City",
+      "stage": "Gatehouse Stage",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Sep 27–Sep 28"
+    },
+    {
+      "id": "y25b_022",
+      "name": "Crimson Pirates",
+      "stage": "Gatehouse Stage",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_023",
+      "name": "Captain NoBeard's Mythical Beasts",
+      "stage": "Gatehouse Stage",
+      "start": "14:30",
+      "end": "14:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_024",
+      "name": "Comedy of Errors, III, i",
+      "stage": "Gatehouse Stage",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_025",
+      "name": "Bardy Pardy",
+      "stage": "Gatehouse Stage",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_026",
+      "name": "Sage O'Silver",
+      "stage": "Gatehouse Stage",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_027",
+      "name": "Shakespeare Approves!",
+      "stage": "Gatehouse Stage",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Sep 27–Oct 19"
+    },
+    {
+      "id": "y25b_028",
+      "name": "Chaste Treasure-PG",
+      "stage": "Gatehouse Stage",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_029",
+      "name": "Crimson Pirates",
+      "stage": "Gatehouse Stage",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_030",
+      "name": "Bard and the Bird",
+      "stage": "Gatehouse Stage",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_031",
+      "name": "Bard City",
+      "stage": "Gatehouse Stage",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_032",
+      "name": "Bad Idea Variety Show",
+      "stage": "Gatehouse Stage",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_033",
+      "name": "Village Court",
+      "stage": "Gatehouse Stage",
+      "start": "16:15",
+      "end": "16:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_034",
+      "name": "Act V! The Changeling-PG13",
+      "stage": "Gatehouse Stage",
+      "start": "16:45",
+      "end": "17:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_035",
+      "name": "Bardy Party",
+      "stage": "Gatehouse Stage",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_036",
+      "name": "Sage O'Silver",
+      "stage": "Gatehouse Stage",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_037",
+      "name": "Bard & The Bird",
+      "stage": "Gatehouse Stage",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_038",
+      "name": "Shakespeare Approves!",
+      "stage": "Gatehouse Stage",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Sep 27–Oct 19"
+    },
+    {
+      "id": "y25b_039",
+      "name": "Daisy O'Danny Swipe Right? (PG13)",
+      "stage": "Gatehouse Stage",
+      "start": "17:45",
+      "end": "18:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_040",
+      "name": "Fools Named \"O\" and La!La! 10:30 AM - Jacob D'Eustachio 10:30 AM - Ship Shape 11:00 AM - Captain NoBeard: Pirate Escape 11:30 PM - The Gwendolyn Show - Full Season 12:00 PM - Dinty the Moor: Escuela Estafa 12:45 PM - Fools Named \"O\" and La!La! 12:45 PM - Jacob D'Eustachio 12:45 PM - Ship Shape 1:15 PM - Dash Rippington's Dangerously Stupid Show (PG) 2:00 PM - Dinty the Moor: Magic 2:45 PM - Fools Named \"O\" and La!La! 2:45 PM - Jacob D'Eustachio 2:45 PM - Ship Shape 3:15 PM - The Gwendolyn Show 3:45 PM - Dinty the Moor: Magic 4:15 PM - Jacob D'Eustachio 4:15 PM - Ship Shape 4:45 PM - The Tempest, IV, i 5:00 PM - Lucky Coincidence: Mentalism 5:30 PM - Dash Rippington's Dangerously Stupid Show 6:15 PM - Pipe Organ Recital",
+      "stage": "Lyric Stage",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_041",
+      "name": "Fools Named \"O\" and La!La!",
+      "stage": "Lyric Stage",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Aug 23–Sep 28"
+    },
+    {
+      "id": "y25b_042",
+      "name": "Jacob D'Eustachio",
+      "stage": "Lyric Stage",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Oct 4–Oct 5"
+    },
+    {
+      "id": "y25b_043",
+      "name": "Ship Shape",
+      "stage": "Lyric Stage",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_044",
+      "name": "Captain NoBeard: Pirate Escape",
+      "stage": "Lyric Stage",
+      "start": "11:00",
+      "end": "11:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_045",
+      "name": "The Gwendolyn Show - Full Season",
+      "stage": "Lyric Stage",
+      "start": "11:30",
+      "end": "11:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_046",
+      "name": "Dinty the Moor: Escuela Estafa",
+      "stage": "Lyric Stage",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_047",
+      "name": "Fools Named \"O\" and La!La!",
+      "stage": "Lyric Stage",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Aug 23–Sep 28"
+    },
+    {
+      "id": "y25b_048",
+      "name": "Jacob D'Eustachio",
+      "stage": "Lyric Stage",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Oct 4–Oct 5"
+    },
+    {
+      "id": "y25b_049",
+      "name": "Ship Shape",
+      "stage": "Lyric Stage",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_050",
+      "name": "Dash Rippington's Dangerously Stupid Show (PG)",
+      "stage": "Lyric Stage",
+      "start": "13:15",
+      "end": "13:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_051",
+      "name": "Dinty the Moor: Magic",
+      "stage": "Lyric Stage",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_052",
+      "name": "Fools Named \"O\" and La!La!",
+      "stage": "Lyric Stage",
+      "start": "14:45",
+      "end": "15:05",
+      "notes": "Aug 23–Sep 28"
+    },
+    {
+      "id": "y25b_053",
+      "name": "Jacob D'Eustachio",
+      "stage": "Lyric Stage",
+      "start": "14:45",
+      "end": "15:05",
+      "notes": "Oct 4–Oct 5"
+    },
+    {
+      "id": "y25b_054",
+      "name": "Ship Shape",
+      "stage": "Lyric Stage",
+      "start": "14:45",
+      "end": "15:05",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_055",
+      "name": "The Gwendolyn Show",
+      "stage": "Lyric Stage",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_056",
+      "name": "Dinty the Moor: Magic",
+      "stage": "Lyric Stage",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_057",
+      "name": "Jacob D'Eustachio",
+      "stage": "Lyric Stage",
+      "start": "16:15",
+      "end": "16:35",
+      "notes": "Oct 4–Oct 5"
+    },
+    {
+      "id": "y25b_058",
+      "name": "Ship Shape",
+      "stage": "Lyric Stage",
+      "start": "16:15",
+      "end": "16:35",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_059",
+      "name": "The Tempest, IV, i",
+      "stage": "Lyric Stage",
+      "start": "16:45",
+      "end": "17:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_060",
+      "name": "Lucky Coincidence: Mentalism",
+      "stage": "Lyric Stage",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_061",
+      "name": "Dash Rippington's Dangerously Stupid Show",
+      "stage": "Lyric Stage",
+      "start": "17:30",
+      "end": "17:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_062",
+      "name": "Pipe Organ Recital",
+      "stage": "Lyric Stage",
+      "start": "18:15",
+      "end": "18:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_063",
+      "name": "Midwife Crisis (PG)",
+      "stage": "Reveler's Bower",
+      "start": "11:00",
+      "end": "11:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_064",
+      "name": "Comedy of Errors, II, i",
+      "stage": "Reveler's Bower",
+      "start": "11:30",
+      "end": "11:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_065",
+      "name": "The Provoked Wife, III, iii",
+      "stage": "Reveler's Bower",
+      "start": "11:40",
+      "end": "12:00",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_066",
+      "name": "Henry VIII, II, i",
+      "stage": "Reveler's Bower",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_067",
+      "name": "A Klasse Akte: Cakes & Ale",
+      "stage": "Reveler's Bower",
+      "start": "12:15",
+      "end": "12:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_068",
+      "name": "Henry VIII, III, i",
+      "stage": "Reveler's Bower",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_069",
+      "name": "Comedy of Errors, II, ii",
+      "stage": "Reveler's Bower",
+      "start": "12:55",
+      "end": "13:15",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_070",
+      "name": "Midwife Crisis (PG)",
+      "stage": "Reveler's Bower",
+      "start": "13:15",
+      "end": "13:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_071",
+      "name": "A Klasse Akte: The Conner & the Alewife",
+      "stage": "Reveler's Bower",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_072",
+      "name": "Midwife Crisis (PG)",
+      "stage": "Reveler's Bower",
+      "start": "14:45",
+      "end": "15:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_073",
+      "name": "Marriage a la Mode, II, i",
+      "stage": "Reveler's Bower",
+      "start": "15:20",
+      "end": "15:40",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_074",
+      "name": "Lady Prudence Court Composer",
+      "stage": "Reveler's Bower",
+      "start": "15:30",
+      "end": "15:50",
+      "notes": "Sep 20–Sep 28"
+    },
+    {
+      "id": "y25b_075",
+      "name": "A Klasse Akte: Casks & Flasks",
+      "stage": "Reveler's Bower",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_076",
+      "name": "Midwife Crisis (PG)",
+      "stage": "Reveler's Bower",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_077",
+      "name": "Columbina: The Courtesan Show (PG)",
+      "stage": "Reveler's Bower",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_078",
+      "name": "Ballet Theatre of MD",
+      "stage": "Globe Theatre",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Aug 30–Sep 1"
+    },
+    {
+      "id": "y25b_079",
+      "name": "Crimson Pirates",
+      "stage": "Globe Theatre",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_080",
+      "name": "Irish Dancers",
+      "stage": "Globe Theatre",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_081",
+      "name": "Crimson Pirates",
+      "stage": "Globe Theatre",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_082",
+      "name": "Happy Theater: Nest",
+      "stage": "Globe Theatre",
+      "start": "11:00",
+      "end": "11:20",
+      "notes": "Aug 23–Aug 24"
+    },
+    {
+      "id": "y25b_083",
+      "name": "Queen of Hoops!",
+      "stage": "Globe Theatre",
+      "start": "11:00",
+      "end": "11:20",
+      "notes": "Sep 6–Oct 19"
+    },
+    {
+      "id": "y25b_084",
+      "name": "Act V! Cupid's Revenge (PG13)",
+      "stage": "Globe Theatre",
+      "start": "11:30",
+      "end": "11:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_085",
+      "name": "A-Per-Se",
+      "stage": "Globe Theatre",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_086",
+      "name": "Queen of Hoops!",
+      "stage": "Globe Theatre",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Sep 6–Oct 19"
+    },
+    {
+      "id": "y25b_087",
+      "name": "Famous Death Scenes with NoBeard and Gwendolyn",
+      "stage": "Globe Theatre",
+      "start": "13:00",
+      "end": "13:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_088",
+      "name": "Shakespeare's Skum: Othello: Having a Bad Day",
+      "stage": "Globe Theatre",
+      "start": "13:30",
+      "end": "13:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_089",
+      "name": "Shakespeare's Macbeth (PG)",
+      "stage": "Globe Theatre",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_090",
+      "name": "Shakespeare's Skum: MacBeth in 20 Minutes or Less",
+      "stage": "Globe Theatre",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_091",
+      "name": "Act V! The Maid's Tragedy, Pt II (PG)",
+      "stage": "Globe Theatre",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_092",
+      "name": "Royal Court Show: A Bride for the King",
+      "stage": "Globe Theatre",
+      "start": "16:15",
+      "end": "16:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_093",
+      "name": "Famous Death Scenes with NoBeard and Gwendolyn",
+      "stage": "Globe Theatre",
+      "start": "16:45",
+      "end": "17:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_094",
+      "name": "Happenstance Theater: Death and the Fool",
+      "stage": "Globe Theatre",
+      "start": "17:15",
+      "end": "17:35",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_095",
+      "name": "The London Broil",
+      "stage": "Royal Fox Theatre",
+      "start": "10:45",
+      "end": "11:05",
+      "notes": "Sep 13–Sep 28"
+    },
+    {
+      "id": "y25b_096",
+      "name": "Puke & Snot",
+      "stage": "Royal Fox Theatre",
+      "start": "10:45",
+      "end": "11:05",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_097",
+      "name": "Paolo Garbanzo: Entertainer Extraordinaire",
+      "stage": "Royal Fox Theatre",
+      "start": "11:30",
+      "end": "11:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_098",
+      "name": "Jacques ze Whipper",
+      "stage": "Royal Fox Theatre",
+      "start": "12:15",
+      "end": "12:35",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_099",
+      "name": "The London Broil",
+      "stage": "Royal Fox Theatre",
+      "start": "12:15",
+      "end": "12:35",
+      "notes": "Sep 13–Sep 28"
+    },
+    {
+      "id": "y25b_100",
+      "name": "Puke & Snot",
+      "stage": "Royal Fox Theatre",
+      "start": "12:15",
+      "end": "12:35",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_101",
+      "name": "Paolo Garbanzo: Entertainer Extraordinaire",
+      "stage": "Royal Fox Theatre",
+      "start": "13:00",
+      "end": "13:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_102",
+      "name": "Jacques ze Whipper",
+      "stage": "Royal Fox Theatre",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_103",
+      "name": "The London Broil",
+      "stage": "Royal Fox Theatre",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Sep 13–Sep 28"
+    },
+    {
+      "id": "y25b_104",
+      "name": "Puke & Snot",
+      "stage": "Royal Fox Theatre",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_105",
+      "name": "Paolo Garbanzo: Entertainer Extraordinaire",
+      "stage": "Royal Fox Theatre",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_106",
+      "name": "Jacques ze Whipper",
+      "stage": "Royal Fox Theatre",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_107",
+      "name": "The London Broil",
+      "stage": "Royal Fox Theatre",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Sep 13–Sep 28"
+    },
+    {
+      "id": "y25b_108",
+      "name": "Puke & Snot",
+      "stage": "Royal Fox Theatre",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_109",
+      "name": "Paolo Garbanzo: Entertainer Extraordinaire",
+      "stage": "Royal Fox Theatre",
+      "start": "16:45",
+      "end": "17:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_110",
+      "name": "The Secret Show: Jacques ze Whipper & Friends",
+      "stage": "Royal Fox Theatre",
+      "start": "17:30",
+      "end": "17:50",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_111",
+      "name": "The Hooligans' Hangover Set",
+      "stage": "White Hart Tavern",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Aug 23–Sep 21"
+    },
+    {
+      "id": "y25b_112",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Sep 27–Sep 28"
+    },
+    {
+      "id": "y25b_113",
+      "name": "The Hooligans' Hangover Set",
+      "stage": "White Hart Tavern",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_114",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "11:15",
+      "end": "11:35",
+      "notes": "Aug 23–Sep 1"
+    },
+    {
+      "id": "y25b_115",
+      "name": "The Bards",
+      "stage": "White Hart Tavern",
+      "start": "11:15",
+      "end": "11:35",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_116",
+      "name": "Shank Painters",
+      "stage": "White Hart Tavern",
+      "start": "11:15",
+      "end": "11:35",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_117",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "11:15",
+      "end": "11:35",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_118",
+      "name": "The Langer's Ball",
+      "stage": "White Hart Tavern",
+      "start": "11:15",
+      "end": "11:35",
+      "notes": "Sep 27–Oct 19"
+    },
+    {
+      "id": "y25b_119",
+      "name": "The Hooligans",
+      "stage": "White Hart Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Aug 23–Sep 21"
+    },
+    {
+      "id": "y25b_120",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 27–Sep 28"
+    },
+    {
+      "id": "y25b_121",
+      "name": "The Hooligans",
+      "stage": "White Hart Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_122",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Aug 23–Sep 1"
+    },
+    {
+      "id": "y25b_123",
+      "name": "The Bards",
+      "stage": "White Hart Tavern",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_124",
+      "name": "Shank Painters",
+      "stage": "White Hart Tavern",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_125",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_126",
+      "name": "The Langer's Ball",
+      "stage": "White Hart Tavern",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Sep 27–Oct 19"
+    },
+    {
+      "id": "y25b_127",
+      "name": "Bardwin the Bard: mini set",
+      "stage": "White Hart Tavern",
+      "start": "13:30",
+      "end": "13:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_128",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Aug 23–Sep 1"
+    },
+    {
+      "id": "y25b_129",
+      "name": "The Bards",
+      "stage": "White Hart Tavern",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_130",
+      "name": "Rowdy Bardlings",
+      "stage": "White Hart Tavern",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_131",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_132",
+      "name": "The Langer's Ball",
+      "stage": "White Hart Tavern",
+      "start": "13:45",
+      "end": "14:05",
+      "notes": "Sep 27–Oct 19"
+    },
+    {
+      "id": "y25b_133",
+      "name": "The Hooligans",
+      "stage": "White Hart Tavern",
+      "start": "14:30",
+      "end": "14:50",
+      "notes": "Aug 23–Sep 21"
+    },
+    {
+      "id": "y25b_134",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "14:30",
+      "end": "14:50",
+      "notes": "Sep 27–Sep 28"
+    },
+    {
+      "id": "y25b_135",
+      "name": "The Hooligans",
+      "stage": "White Hart Tavern",
+      "start": "14:30",
+      "end": "14:50",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_136",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Aug 23–Sep 1"
+    },
+    {
+      "id": "y25b_137",
+      "name": "The Bards",
+      "stage": "White Hart Tavern",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_138",
+      "name": "Rowdy Bardlings",
+      "stage": "White Hart Tavern",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_139",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_140",
+      "name": "The Langer's Ball",
+      "stage": "White Hart Tavern",
+      "start": "15:15",
+      "end": "15:35",
+      "notes": "Sep 27–Oct 19"
+    },
+    {
+      "id": "y25b_141",
+      "name": "MadWitch",
+      "stage": "White Hart Tavern",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_142",
+      "name": "Daisy O'Danny, filler. (PG)",
+      "stage": "White Hart Tavern",
+      "start": "16:45",
+      "end": "17:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_143",
+      "name": "The Hooligans",
+      "stage": "White Hart Tavern",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Aug 23–Sep 21"
+    },
+    {
+      "id": "y25b_144",
+      "name": "Poehemia",
+      "stage": "White Hart Tavern",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Sep 27–Sep 28"
+    },
+    {
+      "id": "y25b_145",
+      "name": "The Hooligans",
+      "stage": "White Hart Tavern",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_146",
+      "name": "Pub Sing (PG)",
+      "stage": "White Hart Tavern",
+      "start": "17:45",
+      "end": "18:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_147",
+      "name": "The Whyrates: Pirate Party",
+      "stage": "Cottage Stage",
+      "start": "11:00",
+      "end": "11:20",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_148",
+      "name": "Storytime in the Grove, presented by Page After Page",
+      "stage": "Cottage Stage",
+      "start": "11:30",
+      "end": "11:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_149",
+      "name": "Vince Conaway, Hammered Dulcimer",
+      "stage": "Cottage Stage",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_150",
+      "name": "Crimson Pirates",
+      "stage": "Cottage Stage",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_151",
+      "name": "Vince Conaway, Hammered Dulcimer",
+      "stage": "Cottage Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_152",
+      "name": "The Whyrates: Pirate Party",
+      "stage": "Cottage Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_153",
+      "name": "Vince Conaway, Hammered Dulcimer",
+      "stage": "Cottage Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Sep 20–Oct 19"
+    },
+    {
+      "id": "y25b_154",
+      "name": "Mistral the Minstrel, A Royal Performance",
+      "stage": "Cottage Stage",
+      "start": "13:00",
+      "end": "13:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_155",
+      "name": "Mustardseed's Fractured Fairy's Tales",
+      "stage": "Cottage Stage",
+      "start": "13:30",
+      "end": "13:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_156",
+      "name": "Sir Richard Mondes: Stories in Songs",
+      "stage": "Cottage Stage",
+      "start": "14:30",
+      "end": "14:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_157",
+      "name": "Brandon Kennedy",
+      "stage": "Cottage Stage",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_158",
+      "name": "Bodhran Basics with Mara",
+      "stage": "Cottage Stage",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Sep 20–Oct 19"
+    },
+    {
+      "id": "y25b_159",
+      "name": "Bardwin the Bard, Minstral",
+      "stage": "Cottage Stage",
+      "start": "15:30",
+      "end": "15:50",
+      "notes": "Aug 23–Sep 14"
+    },
+    {
+      "id": "y25b_160",
+      "name": "Bardwin the Bard, Minstral",
+      "stage": "Cottage Stage",
+      "start": "15:30",
+      "end": "15:50",
+      "notes": "Sep 27–Oct 19"
+    },
+    {
+      "id": "y25b_161",
+      "name": "Painted Trillium",
+      "stage": "Cottage Stage",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_162",
+      "name": "Brandon Kennedy",
+      "stage": "Cottage Stage",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_163",
+      "name": "Meet at Cottage for a Danse Macabre",
+      "stage": "Cottage Stage",
+      "start": "17:15",
+      "end": "17:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_164",
+      "name": "Digger Plotts, GraveSinger",
+      "stage": "Grounds for Defense",
+      "start": "11:30",
+      "end": "11:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_165",
+      "name": "Marriage a la Mode, III, i",
+      "stage": "Grounds for Defense",
+      "start": "12:20",
+      "end": "12:40",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_166",
+      "name": "Militia: Arsenal Training",
+      "stage": "Grounds for Defense",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_167",
+      "name": "The Maid's Tragedy, Pt I (PG)",
+      "stage": "Grounds for Defense",
+      "start": "13:00",
+      "end": "13:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_168",
+      "name": "King at Royal Pavilion",
+      "stage": "Grounds for Defense",
+      "start": "13:15",
+      "end": "13:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_169",
+      "name": "Militia: Arsenal Training",
+      "stage": "Grounds for Defense",
+      "start": "14:15",
+      "end": "14:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_170",
+      "name": "Henry VIII, Act IV, i",
+      "stage": "Grounds for Defense",
+      "start": "14:40",
+      "end": "15:00",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_171",
+      "name": "King at Royal Pavilion",
+      "stage": "Grounds for Defense",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_172",
+      "name": "Militia: Arsenal Training",
+      "stage": "Grounds for Defense",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_173",
+      "name": "Digger Plotts: GraveSinger",
+      "stage": "Grounds for Defense",
+      "start": "16:15",
+      "end": "16:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_174",
+      "name": "Henry VIII, Act V, I, iv",
+      "stage": "Grounds for Defense",
+      "start": "17:25",
+      "end": "17:45",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_175",
+      "name": "King at Royal Pavilion: until 5:45 PM",
+      "stage": "Grounds for Defense",
+      "start": "17:30",
+      "end": "17:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_176",
+      "name": "Naval Academy Pipes & Drums",
+      "stage": "The Blackfriars",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Sep 14 only"
+    },
+    {
+      "id": "y25b_177",
+      "name": "Barely Balanced Comedy & Acrobatics",
+      "stage": "The Blackfriars",
+      "start": "11:15",
+      "end": "11:35",
+      "notes": "Sep 6–Sep 28"
+    },
+    {
+      "id": "y25b_178",
+      "name": "Hilby, skinny German Juggle Boy",
+      "stage": "The Blackfriars",
+      "start": "11:15",
+      "end": "11:35",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_179",
+      "name": "Cirque DeLuxe",
+      "stage": "The Blackfriars",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Aug 23–Sep 1"
+    },
+    {
+      "id": "y25b_180",
+      "name": "Celtic Magic with Daniel GreenWolf & Bella",
+      "stage": "The Blackfriars",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_181",
+      "name": "Adam Crack",
+      "stage": "The Blackfriars",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 13–Sep 28"
+    },
+    {
+      "id": "y25b_182",
+      "name": "Lynx's Swordswallowing Show",
+      "stage": "The Blackfriars",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_183",
+      "name": "Barely Balanced Comedy & Acrobatics",
+      "stage": "The Blackfriars",
+      "start": "12:45",
+      "end": "13:05",
+      "notes": "Sep 6–Sep 28"
+    },
+    {
+      "id": "y25b_184",
+      "name": "Cirque DeLuxe",
+      "stage": "The Blackfriars",
+      "start": "13:30",
+      "end": "13:50",
+      "notes": "Aug 23–Sep 1"
+    },
+    {
+      "id": "y25b_185",
+      "name": "Celtic Magic with Daniel GreenWolf & Bella",
+      "stage": "The Blackfriars",
+      "start": "13:30",
+      "end": "13:50",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_186",
+      "name": "Adam Crack",
+      "stage": "The Blackfriars",
+      "start": "13:30",
+      "end": "13:50",
+      "notes": "Sep 13–Sep 28"
+    },
+    {
+      "id": "y25b_187",
+      "name": "Lynx's Swordswallowing Show",
+      "stage": "The Blackfriars",
+      "start": "13:30",
+      "end": "13:50",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_188",
+      "name": "Barely Balanced Comedy & Acrobatics",
+      "stage": "The Blackfriars",
+      "start": "14:15",
+      "end": "14:35",
+      "notes": "Sep 6–Sep 28"
+    },
+    {
+      "id": "y25b_189",
+      "name": "Hilby, skinny German Juggle Boy",
+      "stage": "The Blackfriars",
+      "start": "14:15",
+      "end": "14:35",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_190",
+      "name": "Knightwings: Birds of Prey",
+      "stage": "The Blackfriars",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_191",
+      "name": "Cirque DeLuxe",
+      "stage": "The Blackfriars",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Aug 23–Sep 1"
+    },
+    {
+      "id": "y25b_192",
+      "name": "Celtic Magic with Daniel GreenWolf & Bella",
+      "stage": "The Blackfriars",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_193",
+      "name": "Adam Crack",
+      "stage": "The Blackfriars",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Sep 13–Sep 28"
+    },
+    {
+      "id": "y25b_194",
+      "name": "Lynx's Swordswallowing Show",
+      "stage": "The Blackfriars",
+      "start": "15:45",
+      "end": "16:05",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_195",
+      "name": "Barely Balanced Comedy & Acrobatics",
+      "stage": "The Blackfriars",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Sep 6–Sep 28"
+    },
+    {
+      "id": "y25b_196",
+      "name": "Hilby, skinny German Juggle Boy",
+      "stage": "The Blackfriars",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_197",
+      "name": "Celtic Magic with Daniel GreenWolf & Bella",
+      "stage": "The Blackfriars",
+      "start": "17:15",
+      "end": "17:35",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_198",
+      "name": "Adam Crack",
+      "stage": "The Blackfriars",
+      "start": "17:15",
+      "end": "17:35",
+      "notes": "Sep 13–Sep 28"
+    },
+    {
+      "id": "y25b_199",
+      "name": "Lynx's Swordswallowing Show",
+      "stage": "The Blackfriars",
+      "start": "17:15",
+      "end": "17:35",
+      "notes": "Oct 11–Oct 19"
+    },
+    {
+      "id": "y25b_200",
+      "name": "Les S. Moore: Will Steal your Stuff!",
+      "stage": "Fortune Stage",
+      "start": "10:45",
+      "end": "11:05",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_201",
+      "name": "The Topsy Turvy Show",
+      "stage": "Fortune Stage",
+      "start": "11:30",
+      "end": "11:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_202",
+      "name": "Martika: One Woman Stunt Show",
+      "stage": "Fortune Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Sep 6–Sep 28"
+    },
+    {
+      "id": "y25b_203",
+      "name": "Hunters of the Unruly Dead: Tudor Mages",
+      "stage": "Fortune Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_204",
+      "name": "The Topsy Turvy Show",
+      "stage": "Fortune Stage",
+      "start": "13:15",
+      "end": "13:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_205",
+      "name": "Children's Knighting Ceremony",
+      "stage": "Fortune Stage",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_206",
+      "name": "The Topsy Turvy Show",
+      "stage": "Fortune Stage",
+      "start": "14:30",
+      "end": "14:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_207",
+      "name": "Martika: One Woman Stunt Show",
+      "stage": "Fortune Stage",
+      "start": "15:30",
+      "end": "15:50",
+      "notes": "Sep 6–Sep 28"
+    },
+    {
+      "id": "y25b_208",
+      "name": "Hunters of the Unruly Dead: Tudor Ghosts",
+      "stage": "Fortune Stage",
+      "start": "15:30",
+      "end": "15:50",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_209",
+      "name": "The Topsy Turvy Show",
+      "stage": "Fortune Stage",
+      "start": "16:15",
+      "end": "16:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_210",
+      "name": "Les S. Moore - Will Steal Your Stuff!",
+      "stage": "Fortune Stage",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_211",
+      "name": "Martika: One Woman Stunt Show",
+      "stage": "Fortune Stage",
+      "start": "17:30",
+      "end": "17:50",
+      "notes": "Sep 6–Sep 28"
+    },
+    {
+      "id": "y25b_212",
+      "name": "Ses Carny's Double-Edged Daredevils",
+      "stage": "Market Stage",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_213",
+      "name": "The Rogues",
+      "stage": "Market Stage",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_214",
+      "name": "sämäs",
+      "stage": "Market Stage",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_215",
+      "name": "Piper Jones",
+      "stage": "Market Stage",
+      "start": "11:30",
+      "end": "11:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_216",
+      "name": "Ses Carny's Double-Edged Daredevils",
+      "stage": "Market Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_217",
+      "name": "The Rogues",
+      "stage": "Market Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_218",
+      "name": "sämäs",
+      "stage": "Market Stage",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_219",
+      "name": "Piper Jones",
+      "stage": "Market Stage",
+      "start": "13:30",
+      "end": "13:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_220",
+      "name": "Ses Carny's Double-Edged Daredevils",
+      "stage": "Market Stage",
+      "start": "14:30",
+      "end": "14:50",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_221",
+      "name": "The Rogues",
+      "stage": "Market Stage",
+      "start": "14:30",
+      "end": "14:50",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_222",
+      "name": "sämäs",
+      "stage": "Market Stage",
+      "start": "14:30",
+      "end": "14:50",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_223",
+      "name": "Piper Jones",
+      "stage": "Market Stage",
+      "start": "15:30",
+      "end": "15:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_224",
+      "name": "Ses Carny's Double-Edged Daredevils",
+      "stage": "Market Stage",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_225",
+      "name": "The Rogues",
+      "stage": "Market Stage",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_226",
+      "name": "sämäs",
+      "stage": "Market Stage",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Oct 4–Oct 19"
+    },
+    {
+      "id": "y25b_227",
+      "name": "Piper Jones",
+      "stage": "Market Stage",
+      "start": "17:00",
+      "end": "17:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_228",
+      "name": "The Rowdy Bardling",
+      "stage": "Boars Head Tavern",
+      "start": "10:30",
+      "end": "10:50",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_229",
+      "name": "MADWITCH",
+      "stage": "Boars Head Tavern",
+      "start": "11:00",
+      "end": "11:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_230",
+      "name": "Collins & Vocke",
+      "stage": "Boars Head Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Aug 23–Aug 24"
+    },
+    {
+      "id": "y25b_231",
+      "name": "Brandon Kennedy",
+      "stage": "Boars Head Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Aug 30–Sep 1"
+    },
+    {
+      "id": "y25b_232",
+      "name": "Bard City",
+      "stage": "Boars Head Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_233",
+      "name": "The Rowdy Bardlings",
+      "stage": "Boars Head Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_234",
+      "name": "The Bards",
+      "stage": "Boars Head Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_235",
+      "name": "Collins & Vocke",
+      "stage": "Boars Head Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Sep 27–Oct 5"
+    },
+    {
+      "id": "y25b_236",
+      "name": "Poehemia",
+      "stage": "Boars Head Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Oct 11–Oct 12"
+    },
+    {
+      "id": "y25b_237",
+      "name": "The Bards",
+      "stage": "Boars Head Tavern",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Oct 18–Oct 19"
+    },
+    {
+      "id": "y25b_238",
+      "name": "Bone & String",
+      "stage": "Boars Head Tavern",
+      "start": "12:30",
+      "end": "12:50",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_239",
+      "name": "Reveler's Roulette",
+      "stage": "Boars Head Tavern",
+      "start": "13:00",
+      "end": "13:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_240",
+      "name": "Collins & Vocke",
+      "stage": "Boars Head Tavern",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Aug 23–Aug 24"
+    },
+    {
+      "id": "y25b_241",
+      "name": "Brandon Kennedy",
+      "stage": "Boars Head Tavern",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Aug 30–Sep 1"
+    },
+    {
+      "id": "y25b_242",
+      "name": "Bard City",
+      "stage": "Boars Head Tavern",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_243",
+      "name": "Bone & String",
+      "stage": "Boars Head Tavern",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_244",
+      "name": "The Bards",
+      "stage": "Boars Head Tavern",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_245",
+      "name": "Collins & Vocke",
+      "stage": "Boars Head Tavern",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Sep 27–Oct 5"
+    },
+    {
+      "id": "y25b_246",
+      "name": "Poehemia",
+      "stage": "Boars Head Tavern",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Oct 11–Oct 12"
+    },
+    {
+      "id": "y25b_247",
+      "name": "The Bards",
+      "stage": "Boars Head Tavern",
+      "start": "14:00",
+      "end": "14:20",
+      "notes": "Oct 18–Oct 19"
+    },
+    {
+      "id": "y25b_248",
+      "name": "Collins & Vocke",
+      "stage": "Boars Head Tavern",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Aug 23–Aug 24"
+    },
+    {
+      "id": "y25b_249",
+      "name": "Brandon Kennedy",
+      "stage": "Boars Head Tavern",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Aug 30–Sep 1"
+    },
+    {
+      "id": "y25b_250",
+      "name": "Bard City",
+      "stage": "Boars Head Tavern",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_251",
+      "name": "Shank Painters",
+      "stage": "Boars Head Tavern",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_252",
+      "name": "The Bards",
+      "stage": "Boars Head Tavern",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_253",
+      "name": "Collins & Vocke",
+      "stage": "Boars Head Tavern",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Sep 27–Oct 5"
+    },
+    {
+      "id": "y25b_254",
+      "name": "Poehemia",
+      "stage": "Boars Head Tavern",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Oct 11–Oct 12"
+    },
+    {
+      "id": "y25b_255",
+      "name": "The Bards",
+      "stage": "Boars Head Tavern",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Oct 18–Oct 19"
+    },
+    {
+      "id": "y25b_256",
+      "name": "Shank Painters",
+      "stage": "Boars Head Tavern",
+      "start": "16:00",
+      "end": "16:20",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_257",
+      "name": "Collins & Vocke",
+      "stage": "Boars Head Tavern",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Aug 23–Aug 24"
+    },
+    {
+      "id": "y25b_258",
+      "name": "Brandon Kennedy",
+      "stage": "Boars Head Tavern",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Aug 30–Sep 1"
+    },
+    {
+      "id": "y25b_259",
+      "name": "Bard City",
+      "stage": "Boars Head Tavern",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Sep 6–Sep 7"
+    },
+    {
+      "id": "y25b_260",
+      "name": "Bone & String",
+      "stage": "Boars Head Tavern",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_261",
+      "name": "The Bards",
+      "stage": "Boars Head Tavern",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Sep 20–Sep 21"
+    },
+    {
+      "id": "y25b_262",
+      "name": "Collins & Vocke",
+      "stage": "Boars Head Tavern",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Sep 27–Oct 5"
+    },
+    {
+      "id": "y25b_263",
+      "name": "Poehemia",
+      "stage": "Boars Head Tavern",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Oct 11–Oct 12"
+    },
+    {
+      "id": "y25b_264",
+      "name": "The Bards",
+      "stage": "Boars Head Tavern",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Oct 18–Oct 19"
+    },
+    {
+      "id": "y25b_265",
+      "name": "Chaste Treasure-PG",
+      "stage": "Boars Head Tavern",
+      "start": "17:30",
+      "end": "17:50",
+      "notes": "Aug 23–Sep 7"
+    },
+    {
+      "id": "y25b_266",
+      "name": "Bone & String",
+      "stage": "Boars Head Tavern",
+      "start": "17:30",
+      "end": "17:50",
+      "notes": "Sep 13–Sep 14"
+    },
+    {
+      "id": "y25b_267",
+      "name": "Bard City",
+      "stage": "Boars Head Tavern",
+      "start": "17:30",
+      "end": "17:50",
+      "notes": "Sep 27–Sep 28"
+    },
+    {
+      "id": "y25b_268",
+      "name": "Piper Jones Band",
+      "stage": "Boars Head Tavern",
+      "start": "18:15",
+      "end": "18:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_269",
+      "name": "Militia Mayhem",
+      "stage": "The Joust Arena",
+      "start": "11:15",
+      "end": "11:35",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_270",
+      "name": "Joust & Equestrian Show - DeBracey Productions",
+      "stage": "The Joust Arena",
+      "start": "12:00",
+      "end": "12:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_271",
+      "name": "Knightwings: Birds of Prey",
+      "stage": "The Joust Arena",
+      "start": "13:00",
+      "end": "13:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_272",
+      "name": "Joust & Equestrian Show - DeBracey Productions",
+      "stage": "The Joust Arena",
+      "start": "15:00",
+      "end": "15:20",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_273",
+      "name": "Knightwings: Birds of Prey",
+      "stage": "The Joust Arena",
+      "start": "16:30",
+      "end": "16:50",
+      "notes": "Every operating day"
+    },
+    {
+      "id": "y25b_274",
+      "name": "Archery Demonstration",
+      "stage": "The Joust Arena",
+      "start": "17:15",
+      "end": "17:35",
+      "notes": "Sep 6–Oct 19"
+    },
+    {
+      "id": "y25b_275",
+      "name": "Joust & Equestrian Show - DeBracey Productions",
+      "stage": "The Joust Arena",
+      "start": "18:00",
+      "end": "18:20",
+      "notes": "Every operating day"
+    }
+  ]
+}
